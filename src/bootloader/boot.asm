@@ -1,5 +1,5 @@
 global _start
-extern kernel_main
+extern kload_main
 
 section .text
 bits 32
@@ -10,7 +10,7 @@ _start:
     push ebx        ; multiboot info pointer
     push eax        ; magic value
 
-    call kernel_main
+    call kload_main
 
 .hang:
     cli

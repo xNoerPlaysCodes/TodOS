@@ -23,7 +23,7 @@ namespace todos::drv {
         information_t get_info() const override;
         void shutdown() override;
     public:
-        void clear();
+        void clear(uint8_t clr = 0x0F);
     public:
         void write(kstd::span<cell_t> cells, int x, int y);
         void write(uint8_t clr, kstd::span<char> buffer, int x, int y);

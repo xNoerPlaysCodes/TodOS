@@ -27,13 +27,11 @@ namespace todos::drv {
         };
     }
 
-    void vga_t::shutdown() {
-        this->backbuffer.resize(0);
-    }
+    void vga_t::shutdown() {}
 
-    void vga_t::clear() {
+    void vga_t::clear(uint8_t clr) {
         for (size_t i = 0; i < 80*25; ++i) {
-            this->vram[i] = (0x0F << 8) | ' ';
+            this->vram[i] = (clr << 8) | ' ';
         }
         this->cx = 0;
         this->cy = 0;

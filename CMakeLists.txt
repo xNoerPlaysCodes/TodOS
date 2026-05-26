@@ -29,6 +29,7 @@ set(TODOS_COMPILER_FLAGS
 )
 
 add_library(${PROJECT_NAME} STATIC
+    src/bootloader/kernel_loader.c
     src/kernel/lib/stb_sprintf.c
 
     src/kernel/main.cpp
